@@ -1,7 +1,6 @@
-#1. input a liat using split( ) method
+#1. input a list using split( ) method
 
 numbers = input("Enter the numebrs: ").split()
-enters the numebsr: 67,66,65,64
 numbers
 
 #2. accepting a list using split() and for-loop
